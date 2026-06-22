@@ -1,0 +1,9 @@
+# build artifacts
+src/*.o
+*.o
+kernel.elf
+kernel8.img
+
+# screendumps
+*.ppm
+*.png
